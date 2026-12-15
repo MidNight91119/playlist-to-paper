@@ -6,6 +6,23 @@ Mira and Dev tap the last seat at the same time. Follow the winning booking thro
 
 Based on the lessons by Sriniously. Expand a page below to read it here. The PDF has clickable replay times and review links.
 
+## Draw from memory
+
+[Download the editable Excalidraw board](https://raw.githubusercontent.com/MidNight91119/playlist-to-paper/main/backend/Backend-Recall.excalidraw)
+
+Match HTTP replies, settle two competing writes and shade the time when the seat map is stale. Then reconstruct a lost reply, replay events after a disconnect and decide whether to expand a release.
+
+Try frames 01–06 with the PDF closed. Use the page number in the upper right if you get stuck. Compare your answers with the sketches in frame 07.
+
+<details>
+<summary>Preview the first exercise</summary>
+
+![Match the outcomes of three seat booking requests to their HTTP status codes](practice.png)
+
+</details>
+
+## Notebook pages
+
 <details open>
 <summary><strong>01 &nbsp; Who gets the last seat?</strong></summary>
 

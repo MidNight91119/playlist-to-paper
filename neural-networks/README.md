@@ -6,6 +6,23 @@ Start with a handwritten 9. Work through the numbers that let a network learn, t
 
 Based on the lessons by 3Blue1Brown, including the guest lesson by Welch Labs. Expand a page below to read it here. The PDF has clickable replay times and review links.
 
+## Draw from memory
+
+[Download the editable Excalidraw board](https://raw.githubusercontent.com/MidNight91119/playlist-to-paper/main/neural-networks/Neural-Networks-Recall.excalidraw)
+
+Build a neuron, plot two gradient steps and trace the loss backwards. Then sample a token, work out which words “bank” can attend to and put the stages of a diffusion model in order.
+
+Try frames 01–06 with the PDF closed. Use the page number in the upper right if you get stuck. Compare your answers with the sketches in frame 07.
+
+<details>
+<summary>Preview the first exercise</summary>
+
+![Move the numbers into a neuron diagram to find its weighted sum, pre-activation and output](practice.png)
+
+</details>
+
+## Notebook pages
+
 <details open>
 <summary><strong>01 &nbsp; From pixels to a prediction</strong></summary>
 
