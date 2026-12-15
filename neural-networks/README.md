@@ -2,7 +2,7 @@
 
 Start with a handwritten 9. Work through the numbers that let a network learn, then see how a model uses context to predict a token or noise to generate an image.
 
-[Download the 9-page PDF](https://raw.githubusercontent.com/MidNight91119/playlist-to-paper/main/neural-networks/Neural-Networks-Crash-Course.pdf) · [Source playlist](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) · [Both crash courses](../README.md)
+[Download the 9-page PDF](https://raw.githubusercontent.com/MidNight91119/playlist-to-paper/main/neural-networks/Neural-Networks-Crash-Course.pdf) · [Source playlist](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) · [All crash courses](../README.md)
 
 Based on the lessons by 3Blue1Brown, including the guest lesson by Welch Labs. Expand a page below to read it here. The PDF has clickable replay times and review links.
 

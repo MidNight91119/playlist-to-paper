@@ -2,7 +2,7 @@
 
 Mira and Dev tap the last seat at the same time. Follow the winning booking through the database, the queue, the live seat map and a release to production.
 
-[Download the 12-page PDF](https://raw.githubusercontent.com/MidNight91119/playlist-to-paper/main/backend/Backend-Crash-Course.pdf) · [Source playlist](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1) · [Both crash courses](../README.md)
+[Download the 12-page PDF](https://raw.githubusercontent.com/MidNight91119/playlist-to-paper/main/backend/Backend-Crash-Course.pdf) · [Source playlist](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1) · [All crash courses](../README.md)
 
 Based on the lessons by Sriniously. Expand a page below to read it here. The PDF has clickable replay times and review links.
 
